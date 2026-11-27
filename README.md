@@ -4,5 +4,5 @@
 
 | Package                  | Download                                                                                                          |
 | ------------------------ | ----------------------------------------------------------------------------------------------------------------- |
-| NH Server                | [Download](nh_erp_m_server.tar.gz)                                                                                |
+| NH Server                | [Download](https://demo-api-1127.wellgroomedpets.com/nh_erp_m_server.tar.gz)                                                                                |
 
